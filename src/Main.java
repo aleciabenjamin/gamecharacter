@@ -6,10 +6,12 @@ public class Main {
 
 		Warrior warrior = new Warrior("Linus", 88, 12);
 		Mage mage = new Mage("Sara", 98, 44);
+		Archer archer = new Archer("Helgi", 45, 66);
 
 		ArrayList<GameCharacter> party = new ArrayList<>();
 		party.add(warrior);
 		party.add(mage);
+		party.add(archer);
 
 		System.out.println();
 
