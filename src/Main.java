@@ -16,7 +16,8 @@ public class Main {
 		System.out.println();
 
 		// Testar inkapslingsregeln som blockerar ett ogiltigt värde
-		warrior.setHealth(-10);
+		archer.setHealth(250);
+		warrior.setHealth(-15);
 
 		System.out.println("=== Äventyrargruppen anfaller ===");
 		for (int i = 0; i < party.size(); i++) {

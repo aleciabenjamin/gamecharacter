@@ -1,7 +1,9 @@
 public abstract class GameCharacter {
 	private final String name;
-	private static int characterCount = 0;
 	private int health;
+	private static int characterCount = 0;
+	private static final int MAX_HEALTH = 200;
+
 
 	public GameCharacter(String name, int health) {
 		this.name = name;
@@ -26,8 +28,10 @@ public abstract class GameCharacter {
 
 	public void setHealth(int newHealth) {
 		if (newHealth <= 0) {
-			System.out.println("Kan inte sätta hälsan till " + newHealth + " HP för " + name + ". Hälsan är forfarande " + this.health + " HP.");
-		} else  {
+			System.out.println("Kan inte sätta hälsan till " + newHealth + " HP för " + name + " (måste vara minst 1 HP). Hälsan är fortfarande " + this.health + " HP.");
+		} else if (newHealth > MAX_HEALTH) {
+			System.out.println("Kan inte sätta hälsan till " + newHealth + " HP för " + name + " (max är " + MAX_HEALTH + " HP). Hälsan är fortfarande " + this.health + " HP.");
+		} else {
 			this.health = newHealth;
 		}
 	}
