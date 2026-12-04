@@ -6,7 +6,7 @@ public class Main {
 
 		Warrior warrior = new Warrior("Linus", 88, 12);
 		Mage mage = new Mage("Sara", 98, 44);
-		Archer archer = new Archer("Helgi", 45, 66);
+		Archer archer = new Archer("Helgi", 110, 1);
 
 		ArrayList<GameCharacter> party = new ArrayList<>();
 		party.add(warrior);
@@ -20,6 +20,11 @@ public class Main {
 		mage.takeDamage(25);
 
 		System.out.println("=== Äventyrargruppen anfaller ===");
+		for (int i = 0; i < party.size(); i++) {
+			performAction(party.get(i));
+		}
+
+		System.out.println("\n=== Runda 2 ===");
 		for (int i = 0; i < party.size(); i++) {
 			performAction(party.get(i));
 		}

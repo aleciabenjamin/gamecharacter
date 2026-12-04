@@ -15,13 +15,18 @@ Ett konsolprogram i Java som demonstrerar objektorienterad programmering med arv
 ```text
 RPG-programmet startar...
 
-Kan inte sätta hälsan till 250 HP för Helgi (max är 200 HP). Hälsan är fortfarande 45 HP.
+Kan inte sätta hälsan till 250 HP för Helgi (max är 200 HP). Hälsan är fortfarande 110 HP.
 Kan inte sätta hälsan till -15 HP för Linus (måste vara minst 1 HP). Hälsan är fortfarande 88 HP.
 Sara tar 25 i skada och har nu 73 HP kvar.
 === Äventyrargruppen anfaller ===
 Linus är för trött för att anfalla!
 Sara kastar ett eldklot! (14 mana kvar)
-Helgi skjuter en pil! (65 pilar kvar)
+Helgi skjuter en pil! (0 pilar kvar)
+
+=== Runda 2 ===
+Linus är för trött för att anfalla!
+Sara har slut på mana och kan inte kasta besvärjelser!
+Helgi har slut på pilar och kan inte skjuta!
 Antal karaktärer i gruppen: 3
 ```
 ## Felsökning
