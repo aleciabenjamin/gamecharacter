@@ -12,6 +12,11 @@ public class Mage extends GameCharacter{
 
 	@Override
 	public void attack() {
-		System.out.println(getName() + " kastar en eldklot och har " + getHealth() + " HP och " + mana + " mana.");
+		if (mana >= 30) {
+			mana -= 30;
+			System.out.println(getName() + " kastar ett eldklot! (" + mana + " mana kvar)");
+		} else {
+			System.out.println(getName() + " har slut på mana och kan inte kasta besvärjelser!");
+		}
 	}
 }

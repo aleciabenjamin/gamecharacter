@@ -15,7 +15,6 @@ public class Main {
 
 		System.out.println();
 
-		// Testar inkapslingsregeln som blockerar ett ogiltigt värde
 		archer.setHealth(250);
 		warrior.setHealth(-15);
 
@@ -24,7 +23,6 @@ public class Main {
 			performAction(party.get(i));
 		}
 
-		// Visar static räknaren
 		System.out.println("Antal karaktärer i gruppen: " + GameCharacter.getCharacterCount());
 	}
 

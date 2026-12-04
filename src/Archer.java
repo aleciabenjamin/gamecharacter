@@ -12,6 +12,11 @@ public class Archer extends GameCharacter {
 
 	@Override
 	public void attack() {
-		System.out.println(getName() + " skjuter en pil och har " + getHealth() + " HP och " + arrows + " pilar.");
+		if (arrows > 0) {
+			arrows--;
+			System.out.println(getName() + " skjuter en pil! (" + arrows + " pilar kvar)");
+		} else {
+			System.out.println(getName() + " har slut på pilar och kan inte skjuta!");
+		}
 	}
 }

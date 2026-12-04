@@ -12,6 +12,11 @@ public class Warrior extends GameCharacter {
 
 	@Override
 	public void attack() {
-		System.out.println(getName() + " svingar sitt svärd och har " + getHealth() + " HP och " + stamina + " uthållighet.");
+		if (stamina >= 20) {
+			stamina -= 20;
+			System.out.println(getName() + " svingar sitt svärd! (" + stamina + " uthållighet kvar)");
+		} else {
+			System.out.println(getName() + " är för trött för att anfalla!");
+		}
 	}
 }
