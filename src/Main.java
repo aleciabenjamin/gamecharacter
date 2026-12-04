@@ -17,6 +17,7 @@ public class Main {
 
 		archer.setHealth(250);
 		warrior.setHealth(-15);
+		mage.takeDamage(25);
 
 		System.out.println("=== Äventyrargruppen anfaller ===");
 		for (int i = 0; i < party.size(); i++) {

@@ -14,6 +14,15 @@ public abstract class GameCharacter {
 
 	public abstract void attack();
 
+	public void takeDamage(int damage) {
+		if (damage <= 0) {
+			System.out.println("Skadan måste vara positiv (försökte ge " + damage + " i skada till " + name + ").");
+		} else {
+			this.health = Math.max(0, this.health - damage);
+			System.out.println(name + " tar " + damage + " i skada och har nu " + health + " HP kvar.");
+		}
+	}
+
 	public String getName() {
 		return name;
 	}
